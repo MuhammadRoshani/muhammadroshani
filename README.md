@@ -1,17 +1,30 @@
-# 👋 Hi I'm Muhammad Roshani
+# 👋 Hi, I'm Muhammad Roshani
 
-💻 I'm a Front-End Developer passionate about creating clean, responsive designs and smooth user experiences.
+💻 I'm a Frontend Developer focused on building modern, responsive, and user-friendly web applications with React, Next.js, and TypeScript.
 
 ---
 
 ## 🚀 Skills
-- HTML | CSS | JavaScript (ES6+) | TypeScript
-- React.js | Redux (RTK)
-- Next.js | MongoDB
-- Node.js | REST API
-- Bootstrap | Sass | Tailwind
-- Git | GitHub
-- NPM | RegEx | Postman
+
+**Frontend Development**
+ - HTML | CSS | JavaScript (ES6+) | TypeScript
+ - React.js | Next.js (App Router & Pages Router)
+ - Responsive Web Design | Bootstrap | Sass | Tailwind CSS
+
+**State Management**
+ - Redux | Redux Toolkit | React Context API
+
+**Backend Development**
+ - Node.js | Express.js | REST API Development & Integration
+ - Authentication & Authorization | JWT | OTP
+ - Axios | bcrypt
+
+**Database**
+ - MongoDB | Mongoose
+
+**Tools & Workflow**
+ - VS Code | Git | GitHub | NPM
+ - Postman | RegEx
 
 ---
 
@@ -40,4 +53,4 @@
 
 ---
 
-✨ Always learning new technologies and working on exciting projects.
+✨ Always learning, building, and exploring new technologies.
