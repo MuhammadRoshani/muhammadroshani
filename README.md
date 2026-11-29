@@ -1,6 +1,6 @@
 # 👋 Hi I'm Muhammad Roshani
 
-💻 I'm a Front-End Developer passionate about creating clean and responsive designs , smooth user experiences.
+💻 I'm a Front-End Developer passionate about creating clean, responsive designs and smooth user experiences.
 
 ---
 
