@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Muhammad Roshani
 
-💻 I'm a Frontend Developer focused on building modern, responsive, and user-friendly web applications with React, Next.js, and TypeScript.
+💻 I'm a Frontend Developer focused on building modern, responsive, and user-friendly web applications with React, Next.js and TypeScript.
 
 I also have experience with backend development, REST APIs, database integration and full-stack application development.
 
