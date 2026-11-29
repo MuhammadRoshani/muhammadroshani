@@ -56,4 +56,4 @@ I also have experience with backend development, REST APIs, database integration
 
 ---
 
-✨ Always learning, building, and exploring new technologies.
+✨ Always learning, building and exploring new technologies.
