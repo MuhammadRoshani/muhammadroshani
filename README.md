@@ -15,7 +15,8 @@
  - Redux | Redux Toolkit | React Context API
 
 **Backend Development**
- - Node.js | Express.js | REST API Development & Integration
+ - Node.js | Express.js | Next.js Route Handlers
+ - REST API Development & Integration
  - Authentication & Authorization | JWT | OTP
  - Axios | bcrypt
 
